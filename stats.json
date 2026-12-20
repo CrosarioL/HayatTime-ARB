@@ -1,12 +1,12 @@
 {
  "brand": "HayatTime Arabic",
- "updated": "2026-12-20T17:29:29Z",
+ "updated": "2026-12-20T18:49:06Z",
  "slots_utc": [
   "12:47",
   "16:47",
   "18:47"
  ],
- "last_slot": "2026-12-20T16:47",
+ "last_slot": "2026-12-20T18:47",
  "queue": {
   "pending": 0,
   "posted": 3,
