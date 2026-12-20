@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime Arabic",
- "updated": "2026-12-20T18:49:06Z",
+ "updated": "2026-12-20T21:55:22Z",
  "slots_utc": [
   "12:47",
   "16:47",
@@ -91,19 +91,19 @@
  },
  "audience": {
   "last_7_days": {
-   "views": 1,
+   "views": 2,
    "views/follow_type": {
-    "NON_FOLLOWER": 1
+    "NON_FOLLOWER": 2
    },
    "views/media_product_type": {
-    "REEL": 1
+    "REEL": 2
    },
-   "reach": 1,
+   "reach": 2,
    "reach/follow_type": {
-    "NON_FOLLOWER": 1
+    "NON_FOLLOWER": 2
    },
    "reach/media_product_type": {
-    "REEL": 1
+    "REEL": 2
    },
    "accounts_engaged": 1,
    "total_interactions": 1,
@@ -240,16 +240,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhK0KipOdkQ/",
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "reels_skip_rate": 0,
-    "avg_watch_time_s": 3.5,
-    "video_view_total_time_s": 3.5
+    "reels_skip_rate": 50,
+    "avg_watch_time_s": 2.7,
+    "video_view_total_time_s": 5.4
    },
    "facebook": {
     "ok": true,
