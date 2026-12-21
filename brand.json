@@ -9,5 +9,10 @@
   "mode": "studio",
   "privacy": "SELF_ONLY",
   "cta": "حمّل HayatTime مجاناً، الرابط في البايو 🔗"
+ },
+ "fb_link_line": "📲 حمّل HayatTime من App Store 👈 https://apps.apple.com/app/id6752973195",
+ "fb_replace": {
+  "الرابط في البايو 👆": "الرابط في الأعلى 👆",
+  "الرابط في البايو": "الرابط في الأعلى"
  }
 }
