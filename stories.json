@@ -17,10 +17,19 @@
  },
  {
   "file": "hayattime_arb_hadith_2.jpg",
-  "status": "pending",
+  "status": "posted",
   "priority": 1,
   "sha": "908c7f3943136628ad94037a40e0d32a9a3b34a9764dc1a42c1adb38dc37387d",
-  "added_at": "2026-12-21T09:59:49Z"
+  "added_at": "2026-12-21T09:59:49Z",
+  "results": {
+   "ig": {
+    "id": "18145190500615313"
+   },
+   "fb": {
+    "id": "4876317785978377"
+   }
+  },
+  "posted_at": "2026-12-21T16:49:48Z"
  },
  {
   "file": "hayattime_arb_update_soon.jpg",
