@@ -1,13 +1,13 @@
 {
-  "name": "HayatTime Arabic",
-  "ig_user_id": "17841462071554177",
-  "fb_page_id": "",
-  "trials": false,
-  "facebook": false,
-  "fb_stories": false,
-  "tiktok": {
-    "mode": "studio",
-    "privacy": "SELF_ONLY",
-    "cta": "حمّل HayatTime مجاناً، الرابط في البايو 🔗"
-  }
+ "name": "HayatTime Arabic",
+ "ig_user_id": "17841462071554177",
+ "fb_page_id": "1545187565343645",
+ "trials": false,
+ "facebook": false,
+ "fb_stories": false,
+ "tiktok": {
+  "mode": "studio",
+  "privacy": "SELF_ONLY",
+  "cta": "حمّل HayatTime مجاناً، الرابط في البايو 🔗"
+ }
 }
