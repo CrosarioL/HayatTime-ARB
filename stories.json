@@ -49,9 +49,18 @@
  },
  {
   "file": "hayattime_arb_android_soon.jpg",
-  "status": "pending",
+  "status": "posted",
   "priority": 1,
   "sha": "13bd83b9451ec4e04bb769e325e5439f07a37ae6803b21fcc3a9f70415db996d",
-  "added_at": "2026-12-21T09:59:49Z"
+  "added_at": "2026-12-21T09:59:49Z",
+  "results": {
+   "ig": {
+    "id": "18142687681639059"
+   },
+   "fb": {
+    "id": "2431045040998908"
+   }
+  },
+  "posted_at": "2026-12-22T12:48:36Z"
  }
 ]
