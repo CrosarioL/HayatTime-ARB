@@ -90,7 +90,8 @@
   "comment": "",
   "status": "pending",
   "priority": 3,
-  "sha256": "285b46763f52e66fb24ccdad45d59cbab6eaa6f8404f0f03fcae4bafe30fbd9a"
+  "sha256": "285b46763f52e66fb24ccdad45d59cbab6eaa6f8404f0f03fcae4bafe30fbd9a",
+  "not_before": "2026-12-23T12:30:00Z"
  },
  {
   "file": "hayattime_arb_dating_tribunal.mp4",
@@ -98,6 +99,7 @@
   "comment": "",
   "status": "pending",
   "priority": 3,
-  "sha256": "d3c631431278fd2b28858c9117a84c70c0ef01354c20f4e5fdf0d4381547baf9"
+  "sha256": "d3c631431278fd2b28858c9117a84c70c0ef01354c20f4e5fdf0d4381547baf9",
+  "not_before": "2026-12-24T12:30:00Z"
  }
 ]
