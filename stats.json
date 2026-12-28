@@ -1,12 +1,12 @@
 {
  "brand": "HayatTime Arabic",
- "updated": "2026-12-28T07:22:30Z",
+ "updated": "2026-12-28T12:50:57Z",
  "slots_utc": [
   "12:47",
   "16:47",
   "18:47"
  ],
- "last_slot": "2026-12-27T18:47",
+ "last_slot": "2026-12-28T12:47",
  "queue": {
   "pending": 0,
   "posted": 8,
@@ -215,8 +215,8 @@
   "last_7_days": {
    "views": 4,
    "views/follow_type": {
-    "NON_FOLLOWER": 2,
-    "FOLLOWER": 2
+    "FOLLOWER": 2,
+    "NON_FOLLOWER": 2
    },
    "views/media_product_type": {
     "REEL": 4
