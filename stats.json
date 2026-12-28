@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime Arabic",
- "updated": "2026-12-27T22:40:17Z",
+ "updated": "2026-12-28T07:22:30Z",
  "slots_utc": [
   "12:47",
   "16:47",
@@ -36,10 +36,6 @@
  "account_views": {
   "instagram": [
    {
-    "date": "2026-12-13",
-    "views": 0
-   },
-   {
     "date": "2026-12-14",
     "views": 0
    },
@@ -90,14 +86,14 @@
    {
     "date": "2026-12-26",
     "views": 1
+   },
+   {
+    "date": "2026-12-27",
+    "views": 0
    }
   ],
   "facebook": [
    {
-    "date": "2026-12-13",
-    "views": 0
-   },
-   {
     "date": "2026-12-14",
     "views": 0
    },
@@ -148,15 +144,15 @@
    {
     "date": "2026-12-26",
     "views": 1
+   },
+   {
+    "date": "2026-12-27",
+    "views": 0
    }
   ],
   "facebook_metric": "page_media_view",
   "facebook_follows": [
    {
-    "date": "2026-12-13",
-    "follows": 0
-   },
-   {
     "date": "2026-12-14",
     "follows": 0
    },
@@ -206,6 +202,10 @@
    },
    {
     "date": "2026-12-26",
+    "follows": 0
+   },
+   {
+    "date": "2026-12-27",
     "follows": 0
    }
   ],
