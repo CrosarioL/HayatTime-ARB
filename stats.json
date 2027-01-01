@@ -1,12 +1,12 @@
 {
  "brand": "HayatTime Arabic",
- "updated": "2027-01-01T07:37:36Z",
+ "updated": "2027-01-01T12:51:07Z",
  "slots_utc": [
   "12:47",
   "16:47",
   "18:47"
  ],
- "last_slot": "2026-12-31T18:47",
+ "last_slot": "2027-01-01T12:47",
  "queue": {
   "pending": 0,
   "posted": 8,
@@ -585,11 +585,11 @@
    "facebook": {
     "ok": true,
     "link": "https://www.facebook.com/reel/1198156549231263/",
-    "views": 1,
-    "fb_reels_total_plays": 1,
+    "views": 2,
+    "fb_reels_total_plays": 2,
     "fb_reels_replay_count": 0,
-    "avg_time_watched_s": 78.6,
-    "view_time_s": 78.6,
+    "avg_time_watched_s": 39.7,
+    "view_time_s": 79.3,
     "post_video_followers": 0,
     "post_video_social_actions": {},
     "retention_pct": [
