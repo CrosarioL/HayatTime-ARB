@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime Arabic",
- "updated": "2026-12-31T20:12:20Z",
+ "updated": "2027-01-01T07:37:36Z",
  "slots_utc": [
   "12:47",
   "16:47",
@@ -36,10 +36,6 @@
  "account_views": {
   "instagram": [
    {
-    "date": "2026-12-17",
-    "views": 0
-   },
-   {
     "date": "2026-12-18",
     "views": 0
    },
@@ -89,15 +85,15 @@
    },
    {
     "date": "2026-12-30",
+    "views": 0
+   },
+   {
+    "date": "2026-12-31",
     "views": 0
    }
   ],
   "facebook": [
    {
-    "date": "2026-12-17",
-    "views": 0
-   },
-   {
     "date": "2026-12-18",
     "views": 0
    },
@@ -148,15 +144,15 @@
    {
     "date": "2026-12-30",
     "views": 0
+   },
+   {
+    "date": "2026-12-31",
+    "views": 1
    }
   ],
   "facebook_metric": "page_media_view",
   "facebook_follows": [
    {
-    "date": "2026-12-17",
-    "follows": 0
-   },
-   {
     "date": "2026-12-18",
     "follows": 0
    },
@@ -206,6 +202,10 @@
    },
    {
     "date": "2026-12-30",
+    "follows": 0
+   },
+   {
+    "date": "2026-12-31",
     "follows": 0
    }
   ],
@@ -395,21 +395,21 @@
    "facebook": {
     "ok": true,
     "link": "https://www.facebook.com/reel/1175205428769079/",
-    "views": 2,
-    "fb_reels_total_plays": 3,
+    "views": 3,
+    "fb_reels_total_plays": 4,
     "fb_reels_replay_count": 1,
-    "avg_time_watched_s": 9.4,
-    "view_time_s": 18.8,
+    "avg_time_watched_s": 7.7,
+    "view_time_s": 23.2,
     "post_video_followers": 0,
     "post_video_social_actions": {},
     "retention_pct": [
      100,
      100,
-     100,
-     100,
-     100,
-     100,
-     100,
+     50.0,
+     50.0,
+     50.0,
+     50.0,
+     50.0,
      0,
      0,
      0,
@@ -422,8 +422,8 @@
      0,
      0,
      0,
-     100,
-     100,
+     50.0,
+     50.0,
      0,
      0,
      0,
