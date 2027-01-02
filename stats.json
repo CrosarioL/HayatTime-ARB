@@ -1,12 +1,12 @@
 {
  "brand": "HayatTime Arabic",
- "updated": "2027-01-02T07:03:33Z",
+ "updated": "2027-01-02T12:50:24Z",
  "slots_utc": [
   "12:47",
   "16:47",
   "18:47"
  ],
- "last_slot": "2027-01-01T18:47",
+ "last_slot": "2027-01-02T12:47",
  "queue": {
   "pending": 0,
   "posted": 8,
@@ -213,22 +213,10 @@
  },
  "audience": {
   "last_7_days": {
-   "views": 1,
-   "views/follow_type": {
-    "NON_FOLLOWER": 1
-   },
-   "views/media_product_type": {
-    "REEL": 1
-   },
-   "reach": 1,
-   "reach/follow_type": {
-    "NON_FOLLOWER": 1
-   },
-   "reach/media_product_type": {
-    "REEL": 1
-   },
-   "accounts_engaged": 1,
-   "total_interactions": 1,
+   "views": 0,
+   "reach": 0,
+   "accounts_engaged": 0,
+   "total_interactions": 0,
    "profile_links_taps": 0
   },
   "refused": {
@@ -244,6 +232,10 @@
    "reached_audience_demographics/gender": "no data",
    "reached_audience_demographics/country": "no data",
    "reached_audience_demographics/city": "no data",
+   "views/follow_type": "no data",
+   "views/media_product_type": "no data",
+   "reach/follow_type": "no data",
+   "reach/media_product_type": "no data",
    "follows_and_unfollows": "no data"
   }
  },
